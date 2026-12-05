@@ -149,6 +149,22 @@
   }
   .work p { margin-top: .45rem; max-width: var(--measure); }
 
+  .photos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(.75rem, 2vw, 1.5rem);
+    margin-top: clamp(2.5rem, 6vw, 5rem);
+  }
+  .photos img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 2px;
+    background: var(--ballast);
+  }
+
   .details {
     display: grid;
     grid-template-columns: max-content minmax(0, 1fr);
@@ -192,6 +208,7 @@
 
   @media (max-width: 760px) {
     .split { grid-template-columns: 1fr; }
+    .photos { grid-template-columns: 1fr; }
     .details { grid-template-columns: 1fr; }
     .details dt { padding-bottom: 0; }
     .details dd { border-top: 0; padding-top: .15rem; }
@@ -272,6 +289,10 @@
           <p>Building and fitting out premises for businesses, such as shops, offices and units.</p>
         </li>
       </ul>
+    </div>
+    <div class="photos">
+      <img src="images/rail.jpg" width="1536" height="1024" loading="lazy" alt="Track workers in orange hi-vis clothing working alongside a newly ballasted twin-track railway">
+      <img src="images/building.jpg" width="1536" height="1024" loading="lazy" alt="A brick building with ground-floor units under construction behind scaffolding on a London street">
     </div>
   </section>
 
